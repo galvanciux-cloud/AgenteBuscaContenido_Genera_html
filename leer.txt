@@ -1,0 +1,11 @@
+=== Instrucciones para usar el Agente de IA ===
+Este programa crea un agente que busca en internet y genera contenido basado en temas que tú elijas.
+Necesitarás proporcionar:
+1. Clave API de Google: Obténla en Google Cloud Console[](https://console.cloud.google.com). Es necesaria para las búsquedas.
+   - Nota: Manténla segura y no la compartas. Si no tienes una, crea una nueva.
+2. ID del motor de búsqueda (CSE ID): Crea un motor en https://cse.google.com/cse y copia el ID.
+3. Consultas (temas): Introduce una lista de temas separados por comas (ejemplo: 'Beneficios de la IA, Energía renovable').
+   - Puedes introducir uno o varios temas. El agente procesará cada uno por separado.
+   - Ejemplo: 'Beneficios de la inteligencia artificial, Ventajas de la energía renovable'
+Los resultados se generarán en un archivo 'output.html' en el mismo directorio que este script.
+==============================================
