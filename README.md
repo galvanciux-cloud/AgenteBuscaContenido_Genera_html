@@ -23,3 +23,20 @@ Agente automatizado en Python que busca información en internet mediante **Goog
    ```bash
    git clone <URL_DE_TU_REPOSITORIO>
    cd <NOMBRE_DE_LA_CARPETA>
+
+   Crea y activa un entorno virtual:
+python -m venv .venv
+# En Linux/macOS:
+source .venv/bin/activate
+# En Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+Instala las dependencias fijadas en requirements.txt:
+pip install -r requirements.txt
+Contenido de requirements.txt:
+beautifulsoup4==4.12.2
+google-api-python-client==2.100.0
+lxml==4.9.3
+requests==2.31.0
+torch==2.1.0
+transformers==4.34.0
+uuid==1.30
